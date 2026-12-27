@@ -1,0 +1,10 @@
+*.DAT
+*.dat
+*.bin
+*.snap
+*.bmp
+__pycache__/
+*.pyc
+sd_out/
+firmware/
+.DS_Store
